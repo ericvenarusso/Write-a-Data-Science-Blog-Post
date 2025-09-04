@@ -1,5 +1,5 @@
 # Write a Data Science blog post
-Udacity Data Scientist Nanodegree Project.
+
 
 ### Table of Contents
 
